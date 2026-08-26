@@ -1,4 +1,4 @@
-#  An Efficient Approach to Detect Helmet and Rider Liveliness Verification to Enhance Safety in EV
+#  Rider Safety Verification for EVs 
 
 ## 📌 Project Overview
 
